@@ -157,5 +157,3 @@ Ideate-Landing-Page-Task-4/
 - **Website**: [techfest.org](https://techfest.org/)
 
 ---
-
-© 1998–2026 Techfest IIT Bombay. All Rights Reserved.
